@@ -1,0 +1,81 @@
+# Toprak — Gizlilik Politikası / Privacy Policy
+
+**Son Güncelleme / Last Updated:** 25 Aralık 2026 / December 25, 2026  
+**Uygulama / Application:** Toprak (`dev.toprak.toprak_app`)  
+**İletişim / Contact:** destek@toprak.app
+
+---
+
+## Türkçe — Gizlilik Politikası (KVKK ve Google Play Uyumlu)
+
+### 1. Amaç ve Tıbbi Sorumluluk Reddi
+**Toprak**, kullanıcıların günlük sağlık alışkanlıklarını takip etmesine ve kanıta dayalı bilimsel sağlık literatürünü incelemesine yardımcı olan bir kişisel sağlık yoldaşıdır.
+- Toprak **kesinlikle tıbbi tanı koymaz, reçete yazmaz, ilaç dozu değiştirmez** ve acil tıbbi müdahale yerine geçmez.
+- Acil durumlarda derhâl **112 Acil** (veya bulunduğunuz ülkenin acil servisi) ile iletişime geçiniz.
+
+### 2. İşlenen Veriler ve İzinler
+Toprak, veri minimizasyonu ilkesiyle yalnızca sizin açıkça paylaştığınız verileri işler:
+- **Sağlık ve Yaşam Günlüğü Verileri:** Gönüllü olarak girdiğiniz uyku süresi, su tüketimi, adım, stres düzeyi, belirti notları, tansiyon, nabız, SpO2, glukoz, ilaç listesi ve sağlık rutinleri.
+- **Tahlil ve İlaç Kutusu Belgeleri (İsteğe Bağlı):** Yalnızca siz açıkça bir PDF veya fotoğraf yüklediğinizde yapısal özet çıkarmak için anlık işlenir. **Ham PDF ve fotoğraf dosyaları kalıcı olarak saklanmaz**; yalnızca sizin onayınızla çıkarılan özet değerler sağlık günlüğünüze kaydedilir.
+- **Mikrofon ve Ses (`RECORD_AUDIO`):** Yalnızca mikrofon düğmesine bastığınızda veya eller-serbest modu açtığınızda konuşmanızı metne çevirmek için kullanılır. Ham ses kayıtları kalıcı olarak depolanmaz.
+- **Kamera ve Beden Algılama (`CAMERA`):** Duruş ve el/baş hareketi algılaması **%100 cihaz üzerinde (on-device)** çalışır. **Hiçbir ham kamera görüntüsü veya video kaydı sunucuya gönderilmez veya kaydedilmez.**
+- **Bildirimler (`POST_NOTIFICATIONS`):** Yalnızca sizin oluşturduğunuz ilaç, su veya sağlık rutini hatırlatıcılarını cihazınızda göstermek için kullanılır.
+
+### 3. Üçüncü Taraf Hizmetler ve Açık Bilimsel Kaynaklar
+- **Yapay Zekâ Yanıt Motoru (Opsiyonel):** Bağlandığınız Toprak Brain sunucusunda yapılandırılmışsa sohbet ve belge analizi için **Google Gemini API** kullanılabilir.
+- **Resmî Bilimsel ve Sağlık Kaynakları:** Literatür araması, günlük sağlık gündemi ve ilaç güvenliği kontrolleri sırasında yalnızca **anonim arama sorguları ve ilaç/konu adları** şu resmî açık API'lere iletilir: **PubMed (NCBI), Europe PMC, OpenAlex, ClinicalTrials.gov, WHO (Dünya Sağlık Örgütü), NIH MedlinePlus ve OpenFDA**. Bu sorgulara hiçbir kişisel kimlik veya kullanıcı sağlık kaydı eklenmez.
+- **Reklam ve Veri Satışı Yoktur:** Toprak hiçbir reklam ağı içermez, verilerinizi üçüncü taraflara satmaz veya pazarlama amacıyla paylaşmaz.
+
+### 4. Veri Saklama ve Güvenlik
+- Sağlık günlüğü, rutinler ve araştırma kütüphanesi verileri yalnızca bağlandığınız Toprak Brain sunucusunun SQLite veritabanında tutulur.
+- Uzak sunucu bağlantılarında HTTPS/WSS aktarım şifrelemesi ve isteğe bağlı Bearer API Token kimlik doğrulaması desteklenir.
+
+### 5. KVKK (6698 Sayılı Kanun) ve GDPR Haklarınız
+6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi ve GDPR kapsamında tüm verileriniz üzerinde tam kontrole sahipsiniz:
+- **Veri Dışa Aktarma (Taşınabilirlik):** Uygulama içinden *Sunucu Ayarları → KVKK Verilerimi Dışa Aktar* seçeneğiyle tüm kayıtlarınızı tek tıkla JSON formatında alabilirsiniz.
+- **Kalıcı Veri Silme (Unutulma Hakkı):** Uygulama içinden *Sunucu Ayarları → Tüm Verilerimi Kalıcı Olarak Sil* adımıyla (çift onaylı) sohbet geçmişi, sağlık günlüğü, rutinler, belge özetleri ve araştırma kütüphanenizin tamamını kalıcı olarak silebilirsiniz.
+- **E-posta ile Talep:** Ayrıca `destek@toprak.app` adresine yazarak bilgi edinme veya veri silme talebinde bulunabilirsiniz.
+
+### 6. Çocukların Gizliliği
+Toprak 18 yaş ve üzeri yetişkin kullanıcılar için tasarlanmıştır; 13 yaş (veya yerel mevzuata göre 16 yaş) altındaki çocuklardan bilerek kişisel veri toplamaz.
+
+### 7. Politika Güncellemeleri
+Bu gizlilik politikası gerektiğinde güncellenebilir; güncel sürüm her zaman bu sayfada yayımlanır.
+
+---
+
+## English — Privacy Policy (GDPR, KVKK & Google Play Compliant)
+
+### 1. Purpose & Medical Disclaimer
+**Toprak** is a personal health companion and evidence-based medical literature assistant designed to help users track daily wellness habits and explore peer-reviewed health information.
+- Toprak **does not provide medical diagnosis, prescriptions, or medication dosage changes**, and is not a substitute for professional medical care or emergency services.
+- In a medical emergency, contact local emergency services immediately (e.g., **112** or **911**).
+
+### 2. Data We Process & Permissions
+Following strict data minimization principles, Toprak processes only information you voluntarily provide:
+- **Health & Wellness Journal:** Sleep hours, hydration, steps, stress scores, symptom notes, vitals (blood pressure, heart rate, SpO2, glucose, temperature), medication lists, and wellness routines you choose to log.
+- **Lab Reports & Medication Box Scans (Optional):** Processed transiently only when you explicitly upload a PDF or image to extract a non-diagnostic structured summary. **Raw uploaded PDFs and photos are never permanently stored**; only extracted summaries are saved if you choose to add them to your journal.
+- **Microphone & Voice (`RECORD_AUDIO`):** Active only when you tap the microphone or enable hands-free listening to transcribe speech to text. Raw voice recordings are not permanently stored.
+- **Camera & On-Device Pose Vision (`CAMERA`):** Posture and gesture detection runs **100% locally on your device**. **No raw camera video or frames are transmitted to servers or stored.**
+- **Notifications (`POST_NOTIFICATIONS`):** Used solely to deliver local reminders for health routines you explicitly create.
+
+### 3. Third-Party Services & Scientific Sources
+- **AI Language Processing (Optional):** When configured on your connected Toprak Brain server, **Google Gemini API** may process conversation or document-analysis prompts.
+- **Public Scientific & Official Health APIs:** Literature searches, daily health briefings, and medication safety lookups send **only anonymous search terms or drug names** (never personal identity or private health records) to **PubMed (NCBI), Europe PMC, OpenAlex, ClinicalTrials.gov, WHO, NIH MedlinePlus, and OpenFDA**.
+- **No Ads, No Data Selling:** Toprak contains zero advertising SDKs and never sells or rents user data to third parties.
+
+### 4. Storage & Security
+- Your journal, routines, and saved research library reside on your configured Toprak Brain server's SQLite database.
+- Encrypted transit (`https://` / `wss://`) and optional Bearer API Token authentication are supported for remote connections.
+
+### 5. Your Privacy Rights (GDPR & KVKK)
+You maintain direct control over your data inside the app:
+- **Export Your Data (Right of Portability):** Open *Server Settings → Export My Data (JSON)* to download all stored records in portable JSON format.
+- **Permanent Data Deletion (Right to Erasure):** Open *Server Settings → Permanently Erase All Data* (two-step confirmation) to permanently wipe all conversations, health logs, routines, document summaries, and saved articles.
+- **Support Contact:** You may also request assistance or data deletion at any time by emailing `destek@toprak.app`.
+
+### 6. Children's Privacy
+Toprak is intended for adults (18+) and does not knowingly collect personal data from children under 13 (or 16 where applicable by local law).
+
+### 7. Policy Updates
+We may update this Privacy Policy from time to time. The latest version will always be published at this URL with the updated date above.
